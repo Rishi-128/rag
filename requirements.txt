@@ -1,0 +1,7 @@
+langchain 
+langchain_community 
+langchain.text_splitters 
+faiss-cpu 
+sentence-transformers 
+rank-bm25 
+groq
